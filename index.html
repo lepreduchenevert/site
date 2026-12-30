@@ -193,9 +193,12 @@ nav.main a.cta:hover{background:var(--green-2)}
 .training-block p{margin:0;color:#33443b}
 .training-block .chips{margin:16px 0 0}
 .training-block .chips span{background:#fff}
-.partners-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.partners-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
 .partners-grid>*{min-width:0}
-.partner{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold-2);border-radius:18px;padding:34px 20px 30px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:168px}
+.partner{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold-2);border-radius:18px;padding:34px 16px 30px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:168px}
+a.partner{text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+a.partner:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+a.partner:focus-visible{outline:3px solid var(--gold-2);outline-offset:3px}
 .partner svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .partner .partner-name{font-family:"Bricolage Grotesque","Archivo",sans-serif;font-weight:800;color:var(--green);font-size:1.28rem;line-height:1.2;overflow-wrap:break-word}
 .contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:52px;align-items:start}
@@ -239,6 +242,7 @@ footer a:hover{color:var(--gold-2)}
   .cards,.detail,.groom,.contact-grid,.elevage-grid,.vehicle-grid,.equip-grid,.season-grid,.tarifs-grid{grid-template-columns:minmax(0,1fr)}
   .news-grid{grid-template-columns:minmax(0,1fr)}
   .partners-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .partners-grid .partner:last-child{grid-column:1/-1}
   .partner{min-height:148px;padding:28px 16px 24px}
   .training-block{padding:22px 20px;gap:16px}
   .training-block .logo-badge{width:64px;height:64px}
@@ -270,7 +274,7 @@ footer a:hover{color:var(--gold-2)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .card{transition:none}
+  .card,a.partner{transition:none}
 }
 </style>
 </head>
@@ -805,6 +809,10 @@ footer a:hover{color:var(--gold-2)}
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3.2-6-7-6-11V5l6-2 6 2v5c0 4-2 7.8-6 11z"/><path d="M12 21V9"/></svg>
         <span class="partner-name">Carnis</span>
       </div>
+      <a class="partner" href="https://cursus.aequitasdogchallenge.fr/connexion" target="_blank" rel="noopener noreferrer" aria-label="Cursus (nouvel onglet)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-4-3.2-6-7-6-11V5l6-2 6 2v5c0 4-2 7.8-6 11z"/><path d="M12 21V9"/></svg>
+        <span class="partner-name">Cursus</span>
+      </a>
     </div>
   </div>
 </section>
